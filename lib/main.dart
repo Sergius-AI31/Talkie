@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'screens/voice_test_screen.dart';
 
 // ==================================================
 // TALKIE — v0.0.2
@@ -286,6 +287,19 @@ class LoginScreen extends StatelessWidget {
                   const Text(
                     'Sin contraseñas. Sin complicaciones.',
                     style: TextStyle(color: textSecondary),
+                  ),
+                  const SizedBox(height: 24),
+                  OutlinedButton.icon(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const VoiceTestScreen(),
+                        ),
+                      );
+                    },
+                    icon: const Icon(Icons.settings_input_antenna),
+                    label: const Text('Prueba de voz real'),
                   ),
                   const SizedBox(height: 48),
                   const Text(
